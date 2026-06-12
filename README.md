@@ -1,10 +1,15 @@
 Need tech content that ranks on Google and explains complex topics in simple English?
 
 I’m Ayumi, a freelance IT Content Writer specializing in:
+
 ✅ AI Tool Reviews – ChatGPT, Canva AI, Midjourney, etc.
+
 ✅ Software Tutorials – “How to use…” step by step guides  
+
 ✅ Tech Blog Articles – Cybersecurity, SaaS, Web Tools, Gadgets
+
 ✅ SEO Optimized – Keywords, Meta Description, Headings included
+
 
 Why work with me:
 - I break down technical topics so beginners can understand
